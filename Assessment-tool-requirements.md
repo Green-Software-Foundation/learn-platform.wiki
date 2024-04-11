@@ -16,7 +16,8 @@ https://github.com/Green-Software-Foundation/learn-platform/wiki/Platform-archit
 
 ## User Journey
 
-
+* Users browse the course content on the website before taking the final quiz
+* Users take the final quiz in the tool, there is no course content
 
 ## As a Learner I want to
 
